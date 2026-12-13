@@ -74,3 +74,12 @@ FR : Comparer toutes les paires dans les deux ordres avec budget préflight et d
 EN: Compare every pair in both orders with preflight budget and visible position disagreements.
 
 ES: Comparar cada par en ambos órdenes con presupuesto previo y desacuerdos de posición visibles.
+
+
+## Mise à jour / Update / Actualización
+
+Une limite de concurrence invalide est refusée avant la première manche.
+
+Reject invalid bracket concurrency before starting the first round.
+
+Rechazar límites de concurrencia no válidos antes de la primera ronda.
